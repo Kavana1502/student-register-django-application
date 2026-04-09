@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<div class="main-container">
+    <div class="container">
+    <h2>Student Registration</h2>
+    <form method="POST">
+        {% csrf_token %}
+
+        <div class="input-group">
+
+        <label>Username: </label><br>
+        <input type="text" name="username"><br><br>
+
+        <label>Password: </label><br>
+        <input type="password" name="password"><br><br>
+        </div>
+        <button type="submit"> Register</button>
+    </form>
+    <a href="/login/">login</a>
+    </div>
+</div>
+
+    
+</body>
+</html>
